@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Önle.net - Geleceği Korumak İçin Bugün Harekete Geç. Toplumsal farkındalık ve önleme stratejileri platformu.">
+    <meta name="keywords" content="toplumsal farkındalık, çevre koruma, sağlık, güvenlik, dijital güvenlik, önleme">
+    <meta name="author" content="Önle.net">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Önle.net - Geleceği Korumak İçin Bugün Harekete Geç">
+    <meta property="og:description" content="90+ konuda toplumsal farkındalık ve önleme stratejileri">
+    <meta property="og:type" content="website">
+
+    <title>ÖNLE - Geleceği Korumak İçin Bugün Harekete Geç</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">ÖNLE</div>
+            <div class="loader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <h1 class="hero-logo">ÖNLE</h1>
+        <p class="hero-tagline">Geleceği Korumak İçin Bugün Harekete Geç</p>
+
+        <div class="scroll-indicator"
+            onclick="document.getElementById('controls').scrollIntoView({behavior: 'smooth'})">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                <path d="M12 5v14M19 12l-7 7-7-7" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Controls Section -->
+    <div class="controls" id="controls">
+        <div class="search-container">
+            <input type="text" class="search-box" id="searchBox"
+                placeholder="🔍 Konu ara... (örn: plastik, sigara, trafik)">
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">Tümü</button>
+            <button class="filter-btn" data-category="environment">🌿 Çevre</button>
+            <button class="filter-btn" data-category="health">💪 Sağlık</button>
+            <button class="filter-btn" data-category="society">👥 Toplum</button>
+            <button class="filter-btn" data-category="security">🔒 Güvenlik</button>
+            <button class="filter-btn" data-category="digital">💻 Dijital</button>
+        </div>
+    </div>
+
+    <!-- Cards Container -->
+    <div class="cards-container" id="cardsContainer"></div>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <div class="modal-header">
+                <span class="modal-icon" id="modalIcon"></span>
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p class="modal-category" id="modalCategory"></p>
+            </div>
+            <div class="modal-body">
+                <svg class="svg-animation" id="svgAnimation"></svg>
+
+                <div class="modal-stats">
+                    <h3>📊 İstatistikler</h3>
+                    <p id="modalStats"></p>
+                </div>
+
+                <div class="modal-ways">
+                    <h3>✅ Korunma Yolları</h3>
+                    <ol id="modalWays"></ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="emergency-numbers">
+                <h3>🚨 ACİL YARDIM NUMARALARI</h3>
+                <div class="numbers-grid">
+                    <div class="emergency-item">
+                        <span>Acil Yardım</span>
+                        <span class="emergency-number">112</span>
+                    </div>
+                    <div class="emergency-item">
+                        <span>Polis</span>
+                        <span class="emergency-number">155</span>
+                    </div>
+                    <div class="emergency-item">
+                        <span>Jandarma</span>
+                        <span class="emergency-number">156</span>
+                    </div>
+                    <div class="emergency-item">
+                        <span>Orman Yangını</span>
+                        <span class="emergency-number">177</span>
+                    </div>
+                    <div class="emergency-item">
+                        <span>Yeşilay</span>
+                        <span class="emergency-number">182</span>
+                    </div>
+                    <div class="emergency-item">
+                        <span>Şiddet Önleme</span>
+                        <span class="emergency-number">183</span>
+                    </div>
+                    <div class="emergency-item">
+                        <span>Çocuk Hattı</span>
+                        <span class="emergency-number">181</span>
+                    </div>
+                    <div class="emergency-item">
+                        <span>İnsan Ticareti</span>
+                        <span class="emergency-number">157</span>
+                    </div>
+                    <div class="emergency-item">
+                        <span>Çalışma Bakanlığı</span>
+                        <span class="emergency-number">170</span>
+                    </div>
+                    <div class="emergency-item">
+                        <span>Sigara Bırakma</span>
+                        <span class="emergency-number">171</span>
+                    </div>
+                    <div class="emergency-item">
+                        <span>Zehir Danışma</span>
+                        <span class="emergency-number">114</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Önle.net - Geleceği Birlikte Koruyalım</p>
+                <p>Toplumsal farkındalık için tasarlandı ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="animations.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
